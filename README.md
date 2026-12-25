@@ -1,16 +1,14 @@
-## Hi there 👋
+# Dowletmyrat Durdymyradow
 
-<!--
-**DowletmyratDurdymyradow/DowletmyratDurdymyradow** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build web applications, interactive 3D experiences, and Windows tools.
 
-Here are some ideas to get you started:
+## Selected work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What I built |
+| --- | --- |
+| [Interactive portfolio](https://dowletmyrat.web.app/) | A portfolio in English, Russian, and Turkmen with an interactive showreel, project demos, and a cover editor that exports PNGs. |
+| [Baraka](https://barakabiz.com/) | An Angular and Firebase storefront with a product catalog, order tracking, and a workspace for staff. |
+| [SERRA](https://serra-drive.epiccacao128.chatgpt.site/) | A WebGL 2 driving game with procedural terrain, changing weather, a garage, and an offline single-file build. |
+| VoxFlow | A Windows dictation workspace with a global shortcut, a floating recording indicator, a personal dictionary, and text-to-speech. |
+
+I work with TypeScript, Angular, React, Three.js, Node.js, and Firebase.
